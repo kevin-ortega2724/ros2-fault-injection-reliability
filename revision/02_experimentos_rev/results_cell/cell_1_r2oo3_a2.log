@@ -1,0 +1,66 @@
+0.057 PARO @21959.5588
+0.090 MARCHA @21959.5921
+0.885 barrera caja2 vistas=1 @21960.3868
+3.097 barrera caja1 vistas=2 @21962.5983
+4.557 recoge caja2 @21964.0588
+6.769 barrera caja0 vistas=3 @21966.2704
+10.124 deja caja2 producidas=1 @21969.6257
+15.757 recoge caja1 @21975.2589
+21.324 deja caja1 producidas=2 @21980.8257
+26.924 recoge caja0 @21986.4255
+27.495 barrera caja2 vistas=4 @21986.9965
+29.951 barrera caja1 vistas=5 @21989.4527
+32.524 deja caja0 producidas=3 @21992.0259
+38.124 recoge caja2 @21997.6256
+43.691 deja caja2 producidas=4 @22003.1925
+49.357 recoge caja1 @22008.8588
+49.896 barrera caja0 vistas=6 @22009.3980
+52.340 barrera caja2 vistas=7 @22011.8422
+54.957 deja caja1 producidas=5 @22014.4590
+60.624 recoge caja0 @22020.1256
+66.191 deja caja0 producidas=6 @22025.6924
+71.857 recoge caja2 @22031.3588
+72.417 barrera caja1 vistas=8 @22031.9191
+74.874 barrera caja0 vistas=9 @22034.3755
+77.424 deja caja2 producidas=7 @22036.9257
+83.024 recoge caja1 @22042.5255
+88.591 deja caja1 producidas=8 @22048.0925
+94.224 recoge caja0 @22053.7255
+94.762 barrera caja2 vistas=10 @22054.2637
+97.244 barrera caja1 vistas=11 @22056.7459
+99.857 deja caja0 producidas=9 @22059.3590
+105.490 recoge caja2 @22064.9922
+111.093 deja caja2 producidas=10 @22070.5950
+116.690 recoge caja1 @22076.1921
+117.214 barrera caja0 vistas=12 @22076.7160
+119.670 barrera caja2 vistas=13 @22079.1720
+122.291 deja caja1 producidas=11 @22081.7925
+127.890 recoge caja0 @22087.3922
+133.457 deja caja0 producidas=12 @22092.9591
+139.090 recoge caja2 @22098.5922
+139.615 barrera caja1 vistas=14 @22099.1168
+142.108 barrera caja0 vistas=15 @22101.6094
+144.691 deja caja2 producidas=13 @22104.1924
+150.290 recoge caja1 @22109.7922
+155.891 deja caja1 producidas=14 @22115.3925
+161.490 recoge caja0 @22120.9921
+161.996 barrera caja2 vistas=16 @22121.4978
+162.690 PARO @22122.1921
+163.524 MARCHA @22123.0257
+165.345 barrera caja1 vistas=17 @22124.8466
+166.990 PARO @22126.4921
+172.024 MARCHA @22131.5255
+173.790 PARO @22133.2921
+177.324 MARCHA @22136.8255
+181.425 deja caja0 producidas=15 @22140.9267
+187.024 recoge caja2 @22146.5254
+192.657 deja caja2 producidas=16 @22152.1591
+198.290 recoge caja1 @22157.7922
+198.790 PARO @22158.2921
+224.490 MARCHA @22183.9921
+224.517 barrera caja0 vistas=18 @22184.0189
+226.973 barrera caja2 vistas=19 @22186.4753
+230.058 deja caja1 producidas=17 @22189.5603
+235.690 recoge caja0 @22195.1922
+237.190 PARO @22196.6921
+INCIDENTE 294.6

@@ -1,0 +1,5 @@
+21:38:47 nominal [0, 0, 0, 0, 0, 0] {'mem_avail_mb': 5560, 'swap_free_mb': 84, 'load1': 9.712890625}
+23:01:14 replica 1 [0, 0, 0, 0, 0, 0] {'mem_avail_mb': 10568, 'swap_free_mb': 930, 'load1': 0.7900390625}
+23:54:23 replica 2 [0, 0, 0, 0, 0, 0] {'mem_avail_mb': 10501, 'swap_free_mb': 930, 'load1': 1.00732421875}
+00:47:33 replica 3 [0, 0, 0, 0, 0, 0] {'mem_avail_mb': 10321, 'swap_free_mb': 938, 'load1': 1.0849609375}
+00:47:33 terminado

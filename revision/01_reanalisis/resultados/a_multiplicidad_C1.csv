@@ -1,0 +1,8 @@
+config,P_outside_CI_if_A_true,P_C1_fails_if_A_true
+d_series,0.04975,0.0435
+d_parallel,0.05275,0.04575
+d_triangle,0.0595,0.05075
+d_units,0.06025,0.05425
+r2oo3,0.057,0.04975
+cen,0.0585,0.05
+ANY_of_6,0.28975,0.257

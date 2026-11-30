@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code or data, please cite it as below."
 title: "Fault-injection tests of reliability models on ROS 2 control architectures: code and raw data"
 type: software
-version: 1.0.0
+version: 1.1.0
 doi: 10.5281/zenodo.23857810
 license: MIT
 repository-code: "https://github.com/kevin-ortega2724/ros2-fault-injection-reliability"
@@ -14,6 +14,10 @@ authors:
   - family-names: "Ortega Quiñones"
     given-names: "Kevin David"
     orcid: "https://orcid.org/0009-0004-6187-0517"
+    affiliation: "Universidad Tecnológica de Pereira"
+  - family-names: "Escobar Mejía"
+    given-names: "Andrés"
+    orcid: "https://orcid.org/0000-0002-0061-4278"
     affiliation: "Universidad Tecnológica de Pereira"
   - family-names: "Holguín Londoño"
     given-names: "Germán Andrés"

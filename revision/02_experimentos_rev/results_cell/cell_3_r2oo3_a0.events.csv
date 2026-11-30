@@ -1,0 +1,23 @@
+event,name,t
+attempt_begin,,28038.7281
+host,10636;930;1.01,28038.7281
+cell_ready,,28049.0699
+healthy,,28053.2266
+kill,v,28054.4106
+spawn,v,28057.0036
+kill,c3,28083.4226
+spawn,c3,28086.1192
+kill,c2,28088.4142
+spawn,c2,28089.2038
+kill,c3,28091.3069
+spawn,c3,28110.1578
+kill,c2,28133.0136
+spawn,c2,28140.4523
+incident,,28143.3955
+proc_state,src,None;State:	S (sleeping)
+proc_state,mon,None;State:	S (sleeping)
+proc_state,c1,None;State:	S (sleeping)
+proc_state,v,None;State:	S (sleeping)
+proc_state,c3,None;State:	S (sleeping)
+proc_state,c2,None;State:	S (sleeping)
+attempt_end,,28143.4461

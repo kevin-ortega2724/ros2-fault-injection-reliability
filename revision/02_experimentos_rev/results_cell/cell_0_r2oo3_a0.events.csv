@@ -1,0 +1,6 @@
+event,name,t
+attempt_begin,,19902.5119
+host,5671;123;2.45,19902.5119
+cell_ready,,19915.8535
+healthy,,19921.0099
+attempt_end,,20581.0752

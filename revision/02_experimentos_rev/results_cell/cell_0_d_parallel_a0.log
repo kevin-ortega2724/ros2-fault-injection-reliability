@@ -1,0 +1,180 @@
+1.842 PARO @19918.1529
+2.694 MARCHA @19919.0050
+3.323 barrera caja2 vistas=1 @19919.6335
+5.716 barrera caja1 vistas=2 @19922.0270
+7.189 recoge caja2 @19923.5001
+9.389 barrera caja0 vistas=3 @19925.6994
+12.890 deja caja2 producidas=1 @19929.2005
+18.522 recoge caja1 @19934.8331
+24.123 deja caja1 producidas=2 @19940.4336
+29.689 recoge caja0 @19945.9999
+30.308 barrera caja2 vistas=4 @19946.6192
+32.731 barrera caja1 vistas=5 @19949.0412
+35.290 deja caja0 producidas=3 @19951.6008
+40.956 recoge caja2 @19957.2665
+46.556 deja caja2 producidas=4 @19962.8669
+52.156 recoge caja1 @19968.4665
+52.736 barrera caja0 vistas=6 @19969.0466
+55.150 barrera caja2 vistas=7 @19971.4605
+57.757 deja caja1 producidas=5 @19974.0673
+63.389 recoge caja0 @19979.6999
+68.989 deja caja0 producidas=6 @19985.3001
+74.589 recoge caja2 @19990.8999
+75.165 barrera caja1 vistas=8 @19991.4756
+77.578 barrera caja0 vistas=9 @19993.8882
+80.156 deja caja2 producidas=7 @19996.4667
+85.756 recoge caja1 @20002.0664
+91.356 deja caja1 producidas=8 @20007.6667
+97.091 recoge caja0 @20013.4014
+97.660 barrera caja2 vistas=10 @20013.9709
+100.067 barrera caja1 vistas=11 @20016.3776
+102.791 deja caja0 producidas=9 @20019.1012
+108.389 recoge caja2 @20024.6999
+113.956 deja caja2 producidas=10 @20030.2667
+119.556 recoge caja1 @20035.8664
+120.193 barrera caja0 vistas=12 @20036.5041
+122.628 barrera caja2 vistas=13 @20038.9390
+125.156 deja caja1 producidas=11 @20041.4670
+130.790 recoge caja0 @20047.1005
+136.356 deja caja0 producidas=12 @20052.6669
+142.023 recoge caja2 @20058.3334
+142.615 barrera caja1 vistas=14 @20058.9256
+145.034 barrera caja0 vistas=15 @20061.3442
+147.623 deja caja2 producidas=13 @20063.9334
+153.256 recoge caja1 @20069.5664
+158.856 deja caja1 producidas=14 @20075.1669
+164.489 recoge caja0 @20080.7998
+165.036 barrera caja2 vistas=16 @20081.3471
+167.473 barrera caja1 vistas=17 @20083.7834
+170.056 deja caja0 producidas=15 @20086.3666
+175.689 recoge caja2 @20091.9997
+181.291 deja caja2 producidas=16 @20097.6014
+186.922 recoge caja1 @20103.2330
+187.474 barrera caja0 vistas=18 @20103.7846
+189.910 barrera caja2 vistas=19 @20106.2203
+192.489 deja caja1 producidas=17 @20108.8001
+198.123 recoge caja0 @20114.4336
+203.723 deja caja0 producidas=18 @20120.0333
+209.323 recoge caja2 @20125.6335
+209.831 barrera caja1 vistas=20 @20126.1414
+212.313 barrera caja0 vistas=21 @20128.6232
+214.889 deja caja2 producidas=19 @20131.2000
+220.522 recoge caja1 @20136.8331
+226.089 deja caja1 producidas=20 @20142.4001
+231.689 recoge caja0 @20147.9998
+232.200 barrera caja2 vistas=22 @20148.5111
+234.704 barrera caja1 vistas=23 @20151.0146
+237.256 deja caja0 producidas=21 @20153.5667
+242.889 recoge caja2 @20159.1998
+248.456 deja caja2 producidas=22 @20164.7667
+254.089 recoge caja1 @20170.3999
+254.604 barrera caja0 vistas=24 @20170.9152
+257.062 barrera caja2 vistas=25 @20173.3730
+259.689 deja caja1 producidas=23 @20176.0001
+265.289 recoge caja0 @20181.5998
+270.856 deja caja0 producidas=24 @20187.1667
+276.456 recoge caja2 @20192.7664
+276.993 barrera caja1 vistas=26 @20193.3037
+279.479 barrera caja0 vistas=27 @20195.7894
+282.056 deja caja2 producidas=25 @20198.3666
+287.689 recoge caja1 @20203.9998
+293.290 deja caja1 producidas=26 @20209.6002
+298.889 recoge caja0 @20215.1998
+299.448 barrera caja2 vistas=28 @20215.7585
+301.915 barrera caja1 vistas=29 @20218.2253
+304.456 deja caja0 producidas=27 @20220.7667
+310.056 recoge caja2 @20226.3664
+315.623 deja caja2 producidas=28 @20231.9334
+321.256 recoge caja1 @20237.5664
+321.805 barrera caja0 vistas=30 @20238.1158
+324.240 barrera caja2 vistas=31 @20240.5504
+326.823 deja caja1 producidas=29 @20243.1334
+332.422 recoge caja0 @20248.7331
+338.023 deja caja0 producidas=30 @20254.3334
+343.656 recoge caja2 @20259.9664
+344.198 barrera caja1 vistas=32 @20260.5091
+346.683 barrera caja0 vistas=33 @20262.9933
+349.256 deja caja2 producidas=31 @20265.5666
+354.856 recoge caja1 @20271.1664
+360.456 deja caja1 producidas=32 @20276.7667
+366.056 recoge caja0 @20282.3665
+366.578 barrera caja2 vistas=34 @20282.8884
+369.050 barrera caja1 vistas=35 @20285.3606
+371.656 deja caja0 producidas=33 @20287.9669
+377.256 recoge caja2 @20293.5664
+382.856 deja caja2 producidas=34 @20299.1667
+388.489 recoge caja1 @20304.7998
+389.001 barrera caja0 vistas=36 @20305.3118
+391.467 barrera caja2 vistas=37 @20307.7775
+394.089 deja caja1 producidas=35 @20310.4001
+399.722 recoge caja0 @20316.0331
+405.289 deja caja0 producidas=36 @20321.6001
+410.889 recoge caja2 @20327.1998
+411.406 barrera caja1 vistas=38 @20327.7172
+413.874 barrera caja0 vistas=39 @20330.1848
+416.456 deja caja2 producidas=37 @20332.7667
+422.056 recoge caja1 @20338.3664
+427.656 deja caja1 producidas=38 @20343.9667
+433.256 recoge caja0 @20349.5664
+433.803 barrera caja2 vistas=40 @20350.1136
+436.261 barrera caja1 vistas=41 @20352.5716
+438.890 deja caja0 producidas=39 @20355.2002
+444.522 recoge caja2 @20360.8331
+450.090 deja caja2 producidas=40 @20366.4004
+455.722 recoge caja1 @20372.0331
+456.310 barrera caja0 vistas=42 @20372.6203
+458.737 barrera caja2 vistas=43 @20375.0482
+461.323 deja caja1 producidas=41 @20377.6334
+466.922 recoge caja0 @20383.2332
+472.623 deja caja0 producidas=42 @20388.9336
+478.222 recoge caja2 @20394.5331
+478.850 barrera caja1 vistas=44 @20395.1609
+481.279 barrera caja0 vistas=45 @20397.5899
+483.789 deja caja2 producidas=43 @20400.1000
+489.422 recoge caja1 @20405.7331
+495.023 deja caja1 producidas=44 @20411.3334
+500.656 recoge caja0 @20416.9663
+501.203 barrera caja2 vistas=46 @20417.5133
+503.661 barrera caja1 vistas=47 @20419.9715
+506.223 deja caja0 producidas=45 @20422.5336
+511.822 recoge caja2 @20428.1331
+517.423 deja caja2 producidas=46 @20433.7334
+523.022 recoge caja1 @20439.3331
+523.609 barrera caja0 vistas=48 @20439.9197
+526.044 barrera caja2 vistas=49 @20442.3547
+528.623 deja caja1 producidas=47 @20444.9333
+534.222 recoge caja0 @20450.5331
+539.823 deja caja0 producidas=48 @20456.1334
+545.422 recoge caja2 @20461.7331
+545.975 barrera caja1 vistas=50 @20462.2857
+548.435 barrera caja0 vistas=51 @20464.7458
+550.989 deja caja2 producidas=49 @20467.3001
+556.590 recoge caja1 @20472.9010
+562.189 deja caja1 producidas=50 @20478.5001
+567.790 recoge caja0 @20484.1004
+568.350 barrera caja2 vistas=52 @20484.6607
+570.807 barrera caja1 vistas=53 @20487.1173
+573.390 deja caja0 producidas=51 @20489.7005
+579.022 recoge caja2 @20495.3331
+584.623 deja caja2 producidas=52 @20500.9334
+590.222 recoge caja1 @20506.5331
+590.762 barrera caja0 vistas=54 @20507.0728
+593.226 barrera caja2 vistas=55 @20509.5369
+595.823 deja caja1 producidas=53 @20512.1334
+601.456 recoge caja0 @20517.7663
+607.090 deja caja0 producidas=54 @20523.4007
+612.823 recoge caja2 @20529.1335
+613.338 barrera caja1 vistas=56 @20529.6486
+615.800 barrera caja0 vistas=57 @20532.1105
+618.423 deja caja2 producidas=55 @20534.7333
+624.122 recoge caja1 @20540.4331
+629.756 deja caja1 producidas=56 @20546.0672
+635.423 recoge caja0 @20551.7336
+635.941 barrera caja2 vistas=58 @20552.2518
+638.439 barrera caja1 vistas=59 @20554.7498
+641.056 deja caja0 producidas=57 @20557.3671
+646.656 recoge caja2 @20562.9664
+652.256 deja caja2 producidas=58 @20568.5666
+657.856 recoge caja1 @20574.1667
+658.363 barrera caja0 vistas=60 @20574.6738
+660.861 barrera caja2 vistas=61 @20577.1719

@@ -1,0 +1,17 @@
+{
+ "frozen": "2026-11-29T18:11:46",
+ "sha256": {
+  "PROTOCOL_REV.md": "5a7acbadc93ef0bc2ab551a60d1befd78874969af81bc558c8757870bc6fc844",
+  "predicciones_congeladas.txt": "4c2b47a6cf361db49af07ce29ba72186038300d6ce7c42e7943d4d65d2ec06f3",
+  "component_rev.py": "ff966c15b2b9072e5e83d7ba859f30868cc045502e2aefbb06bdabc3ce878d16",
+  "predict_rev.py": "46256e495e7f8ecf812b4a00493a085503d51cd3b41c48e5474c516d1608a904",
+  "run_rev.py": "39ced05c8e7f41ea313b292ab1d88b1e24b22b375591c8dac87a32902b72af74",
+  "run_cell_rev.py": "32a7929ecd67aa2288285c4423037d2a35ca0aabdf1b6f0c8d24fb5100cfbf7e",
+  "line_controller_rev.py": "a81aec79af3790011acaa526111e35fd290ab61bee1d05355b7ad48c801f5f09",
+  "../../experiments/ros2_pilot/configs.py": "2165bfdc02987363ac920a58ce977f79d78085c4dc05dd4672a4ad840d95ed88",
+  "../../experiments/ros2_pilot/supervisor.py": "b2bf50cdd0fa6989f83287c10081fb6f96a4666d035401726f25ce5ac56e395b",
+  "../../experiments/ros2_studies/common.py": "b904235ae846a25403c5f4c9f16d643a8eb2c5294eb6ea984351775708337dce",
+  "../../experiments/ros2_studies/run_cell.py": "00d3be6ad0e21cd50cfe18d7604e8d561189557051b6a55aa5950ec74ded2f78",
+  "../../experiments/ros2_cell/headless_cell.sh": "0a39b582cda958fec38a324193dfb340f0647d00eb76ef2a4fa30748b3129f1b"
+ }
+}

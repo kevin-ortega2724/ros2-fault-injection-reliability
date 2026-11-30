@@ -1,0 +1,49 @@
+event,name,t
+attempt_begin,,21951.4578
+host,8130;930;6.26,21951.4578
+cell_ready,,21958.0089
+healthy,,21961.5340
+kill,c2,22006.4228
+spawn,c2,22015.1111
+kill,c3,22019.5437
+spawn,c3,22022.0423
+kill,c1,22030.5856
+spawn,c1,22030.9126
+kill,c3,22076.9307
+spawn,c3,22081.0619
+kill,c3,22087.5049
+spawn,c3,22093.5623
+kill,c1,22120.3930
+kill,c2,22121.6944
+spawn,c2,22122.5607
+kill,c2,22125.9959
+spawn,c2,22131.0592
+kill,v,22132.8087
+kill,c2,22133.1887
+spawn,c2,22133.2660
+spawn,c1,22135.8494
+spawn,v,22136.2280
+kill,c2,22137.3517
+spawn,c2,22138.1600
+kill,v,22157.7854
+kill,c3,22159.2558
+spawn,v,22159.5896
+spawn,c3,22161.5426
+kill,v,22174.3194
+kill,c1,22177.4325
+spawn,c1,22178.3118
+spawn,v,22182.5726
+kill,v,22196.2193
+spawn,v,22198.5043
+kill,c3,22200.1952
+kill,c1,22202.5244
+spawn,c3,22204.6848
+spawn,c1,22210.3963
+incident,,22256.1669
+proc_state,src,None;State:	S (sleeping)
+proc_state,mon,None;State:	S (sleeping)
+proc_state,c2,None;State:	S (sleeping)
+proc_state,v,None;State:	S (sleeping)
+proc_state,c3,None;State:	S (sleeping)
+proc_state,c1,None;State:	S (sleeping)
+attempt_end,,22256.2214

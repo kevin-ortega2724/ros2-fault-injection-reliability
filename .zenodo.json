@@ -1,6 +1,6 @@
 {
   "title": "Fault-injection tests of reliability models on ROS 2 control architectures: code and raw data",
-  "description": "Code, frozen protocols, SHA-256 hashes, raw data and post-hoc analyses for a study that injects process-kill faults into six ROS 2 control architectures and compares observed time to loss of function and simulated cell production with exact Markov chain predictions. Faults are emulated software crashes at accelerated rates; the work cell is simulated, without contact physics or a PLC. Code is under the MIT license and data under CC BY 4.0.",
+  "description": "Code, frozen protocols, SHA-256 hashes, raw data and post-hoc analyses for a study that injects process-kill faults into six ROS 2 control architectures and compares observed time to loss of function and simulated cell production with exact Markov chain predictions. Faults are emulated software crashes at accelerated rates; the work cell is simulated, without contact physics or a PLC. Version 1.1.0 adds, in the folder revision/, the data and code of the exploratory studies run during peer review (mechanism audit AUD, matched marginal rates MM, common-cause factor 0.4 CC40, 100 Hz source HZ, Reliable QoS REL and three additional production replicates E1b-R), under a protocol frozen before measurement, together with the literature-search log and the analysis scripts. Files of version 1.0.0 are unchanged. Code is under the MIT license and data under CC BY 4.0.",
   "upload_type": "software",
   "access_right": "open",
   "license": "MIT",
@@ -14,6 +14,11 @@
       "name": "Ortega Quiñones, Kevin David",
       "affiliation": "Universidad Tecnológica de Pereira",
       "orcid": "0009-0004-6187-0517"
+    },
+    {
+      "name": "Escobar Mejía, Andrés",
+      "affiliation": "Universidad Tecnológica de Pereira",
+      "orcid": "0000-0002-0061-4278"
     },
     {
       "name": "Holguín Londoño, Germán Andrés",
@@ -34,5 +39,6 @@
     "redundancy",
     "industrial automation"
   ],
-  "notes": "Carried out within project 6-25-4, Universidad Tecnológica de Pereira. No external funding."
+  "notes": "Carried out within project 6-25-4, Universidad Tecnológica de Pereira. No external funding.",
+  "version": "1.1.0"
 }

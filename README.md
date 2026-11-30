@@ -2,8 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23857810.svg)](https://doi.org/10.5281/zenodo.23857810)
 
-Code and raw data. Authors: Daniela Buitrago Largo, Kevin David Ortega Quiñones, Germán Andrés Holguín Londoño and
-Mauricio Holguín Londoño, Universidad Tecnológica de Pereira.
+Code and raw data. Authors: Daniela Buitrago Largo, Kevin David Ortega Quiñones, Andrés Escobar Mejía, Mauricio Holguín
+Londoño and Germán Andrés Holguín Londoño, Universidad Tecnológica de Pereira.
 
 Process-kill faults are injected into six ROS 2 architectures. Observed time to loss of function and cell
 production are compared with exact Markov chain predictions fixed before measurement. Faults are emulated
@@ -55,6 +55,11 @@ domain; the runners abandon that domain and record an incident. Writing into `re
 
 From `ros2/ros2_studies`, with `PYTHONPATH=.:../ros2_pilot`: `python3 posthoc/production_sensitivity.py` and
 `python3 posthoc/model_checks.py` (no ROS). `posthoc/audit_initial_state.py` needs ROS 2 and takes about 40 min.
+
+## Revision material (version 1.1.0, `revision/`)
+
+Added during peer review; nothing in `ros2/` was changed. Exploratory studies under a separate protocol frozen on
+2026-11-29 (`revision/02_experimentos_rev/PROTOCOL_REV.md`, SHA-256 in `freeze_rev.json`); see `revision/README.md`.
 
 ## Licenses
 

@@ -1,0 +1,14 @@
+L = 1.661 mu = 0.17665
+AUD (A, B):
+  d_series    A=  20.00  B=  20.00
+  d_parallel  A=  28.19  B=  15.00
+  d_triangle  A=  25.76  B=  12.00
+  d_units     A=  58.98  B=  58.98
+  r2oo3       A=  44.07  B=  44.07
+  cen         A=  47.19  B=  47.19
+  d_dual      A=  31.48  B=  11.51
+MM (independiente, tasa marginal igualada) y CC40:
+  d_parallel  A= 28.19 A_MM= 27.55 A+CC(0.2)= 24.36 A+CC(0.4)= 21.31
+  r2oo3       A= 44.07 A_MM= 36.76 A+CC(0.2)= 33.15 A+CC(0.4)= 26.16
+  cen         A= 47.19 A_MM= 43.66 A+CC(0.2)= 31.07 A+CC(0.4)= 22.79
+  d_units     A= 58.98 A_MM= 57.58 A+CC(0.2)= 38.17 A+CC(0.4)= 27.92

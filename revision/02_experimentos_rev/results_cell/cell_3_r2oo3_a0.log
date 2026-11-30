@@ -1,0 +1,12 @@
+0.095 MARCHA @28051.3201
+0.741 barrera caja2 vistas=1 @28051.9664
+3.040 barrera caja1 vistas=2 @28054.2658
+3.661 PARO @28054.8867
+9.495 MARCHA @28060.7200
+10.728 recoge caja2 @28061.9534
+12.909 barrera caja0 vistas=3 @28064.1348
+16.295 deja caja2 producidas=1 @28067.5204
+21.895 recoge caja1 @28073.1200
+27.495 deja caja1 producidas=2 @28078.7207
+32.695 PARO @28083.9201
+INCIDENTE 90.2

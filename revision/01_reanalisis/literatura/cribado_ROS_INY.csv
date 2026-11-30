@@ -1,0 +1,22 @@
+id,doi,title,year,venue,queries
+https://openalex.org/W4402687468,https://doi.org/10.2514/6.2024-4624,A Fault Injection Framework to Support STPA-Driven Hazard Assessment in a UAM Simulator,2024,AIAA AVIATION Forum,Q1
+https://openalex.org/W4409076728,https://doi.org/10.1109/access.2025.3556864,Watch Your Callback: Offline Anomaly Detection Using Machine Learning in ROS 2,2025,IEEE Access,Q1
+https://openalex.org/W7125116483,https://doi.org/10.48550/arxiv.2601.13732,SUNSET - A Sensor-fUsioN based semantic SegmEnTation exemplar for ROS-based self-adaptation,2026,arXiv (Cornell University),Q1
+https://openalex.org/W7135412242,https://doi.org/10.5281/zenodo.19023904,ARVS: Adaptive Robust Verification System,2026,Zenodo (CERN European Organization for Nuclear Research),Q1
+https://openalex.org/W2945771225,https://doi.org/10.1109/icsa-c.2019.00020,A Retargetable Fault Injection Framework for Safety Validation of Autonomous Vehicles,2019,IEEE International Conference on Software Architecture Companion (ICSA-C),Q1
+https://openalex.org/W4387123788,https://doi.org/10.1109/case56687.2023.10260634,Case Study: ROS-Based Fault Injection for Risk Analysis of Robotic Manipulator,2023,IEEE International Conference on Automation Science and Engineering (CASE),Q1
+https://openalex.org/W4401947723,https://doi.org/10.1117/12.3040511,Design of the unmanned vehicle steer-by-wire sensor fault-tolerant control experimental platform,2024,International Conference on Electromechanical Control Technology and Transportation (ICECTT),Q1
+https://openalex.org/W4386389450,https://doi.org/10.4316/aece.2023.03006,ROSMutation: Mutation Based Automated Testing for ROS Compatible Robotic Software,2023,Advances in Electrical and Computer Engineering,Q1
+https://openalex.org/W4415041978,https://doi.org/10.3850/978-981-94-3281-3_esrel-sra-e2025-p6239-cd,A Time-Series Data Generation Tool for Risk Assessment of Robotic Applications,2025,European Safety and Reliability Conference (ESREL),Q1
+https://openalex.org/W7220373646,https://doi.org/10.5281/zenodo.23162058,CoreSense Inspection Testbed Simulated Dataset,2026,Zenodo (CERN European Organization for Nuclear Research),Q1
+https://openalex.org/W4383817234,https://doi.org/10.1016/j.softx.2023.101463,Tailored mutation-based software fault injection tool (IM-FIT),2023,SoftwareX,Q1
+https://openalex.org/W7223657724,https://doi.org/10.48550/arxiv.2610.32633,Natural-Language to Nav2: Operational Policies for Costmap-Based Navigation,2026,arXiv (Cornell University),Q1
+https://openalex.org/W4415277726,https://doi.org/10.5505/pajes.2025.37200,A novel verification tool suite for industrial robotic systems evaluation results,2025,Pamukkale University Journal of Engineering Sciences,Q1 Q4
+https://openalex.org/W7131907972,https://doi.org/10.1109/sii64115.2026.11404710,Broken in Transit: Detecting Type Confusion in ROS 2 Deserialization via Fuzzing,2026,IEEE/SICE International Symposium on System Integration (SII),Q2
+https://openalex.org/W3094453511,https://doi.org/10.1109/sbac-pad49847.2020.00038,A Robotic Communication Middleware Combining High Performance and High Reliability,2020,International Symposium on Computer Architecture and High Performance Computing (SBAC-PAD),Q2
+https://openalex.org/W3207431178,https://doi.org/10.1109/icra48506.2021.9560876,Effective Crash Recovery of Robot Software Programs in ROS,2021,Proceedings - IEEE International Conference on Robotics and Automation/Proceedings,Q2
+https://openalex.org/W4414588584,https://doi.org/10.7302/25822,Intrusion Detection for Cyber-Physical Attacks on ROS-Based Collaborative Robots,2025,Deep Blue (University of Michigan),Q2
+https://openalex.org/W7167743735,https://doi.org/10.25949/32014023,Toward Bidirectional Integration of Neural Networks and Software Testing: From Enhancing Fuzzing to Validating ROS-based Autonomous Systems,2026,Figshare,Q2
+https://openalex.org/W7213575434,,Autonomous Vision-Based Drone Navigation with Magnetic Docking,2026,Opus-HSO (Offenburg University of Applied Sciences),Q2
+https://openalex.org/W4361792275,https://doi.org/10.1109/qrs-c57518.2022.00016,Simulation of Sensor Spoofing Attacks on Unmanned Aerial Vehicles using the Gazebo Simulator,2022,"IEEE International Conference on Software Quality, Reliability and Security Companion (QRS-C)",Q2
+https://openalex.org/W7147292129,https://doi.org/10.48550/arxiv.2603.26997,ROSClaw: An OpenClaw ROS 2 Framework for Agentic Robot Control and Interaction,2026,arXiv (Cornell University),Q5

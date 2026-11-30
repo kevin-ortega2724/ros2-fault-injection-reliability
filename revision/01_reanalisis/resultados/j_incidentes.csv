@@ -1,0 +1,12 @@
+phase,config,attempt,t_since_healthy_s,mon_silent_s,stale_edges,unmatched_alive_pairs,all_processes_alive
+1,cen,0,875.0141000000003,59.99989999999889,p->a2 (60 s); a2->mon (60 s); a1->mon (60 s); s1->p (77 s); s2->p (60 s); p->a1 (60 s),"s1->p (entrada reinicio despues, 20 s); s2->p (entrada reinicio despues, 20 s)",True
+1,r2oo3,0,905.7332999999999,60.004799999998795,v->mon (60 s); c3->v (72 s); c1->v (60 s),"c3->v (entrada reinicio despues, 33 s)",True
+1,r2oo3,1,434.3269,60.003600000000006,v->mon (60 s); c1->v (60 s); c3->v (60 s),"c1->v (entrada reinicio despues, 16 s); c3->v (entrada reinicio despues, 23 s)",True
+1,r2oo3,2,294.6329000000005,60.00149999999849,v->mon (60 s); c1->v (60 s); c3->v (56 s); c2->v (60 s),"c1->v (entrada reinicio despues, 46 s); c3->v (entrada reinicio despues, 51 s); c2->v (receptor reinicio despues, 58 s)",True
+1,r2oo3,3,710.579099999999,60.001100000001315,v->mon (60 s); c1->v (60 s); c2->v (26 s); c3->v (60 s),"c2->v (entrada reinicio despues, 24 s)",True
+1,r2oo3,4,658.3132000000005,60.004400000001624,v->mon (60 s); c1->v (59 s); c3->v (60 s); c2->v (108 s),"c1->v (entrada reinicio despues, 5 s); c3->v (entrada reinicio despues, 54 s); c2->v (entrada reinicio despues, 80 s)",True
+2,r2oo3,0,523.9917000000023,60.00310000000172,v->mon (60 s); c1->v (60 s); c2->v (13 s); c3->v (73 s),"c1->v (entrada reinicio despues, 28 s); c2->v (entrada reinicio despues, 12 s); c3->v (entrada reinicio despues, 40 s)",True
+2,r2oo3,1,431.6724000000031,60.00010000000111,v->mon (60 s); c1->v (60 s); c3->v (55 s); c2->v (62 s),"c1->v (receptor reinicio despues, 57 s); c3->v (entrada reinicio despues, 50 s); c2->v (receptor reinicio despues, 57 s)",True
+3,d_parallel,0,2259.6751000000004,60.00330000000031,lb->p2 (60 s); la->p2 (105 s); p2->mon (60 s),"lb->p2 (entrada reinicio despues, 47 s); la->p2 (entrada reinicio despues, 37 s)",True
+3,r2oo3,0,90.16889999999694,60.00399999999718,v->mon (60 s); c1->v (89 s); c2->v (55 s); c3->v (60 s),"c1->v (receptor reinicio despues, 86 s); c3->v (entrada reinicio despues, 33 s)",True
+3,r2oo3,1,124.8702000000012,60.00180000000182,v->mon (60 s); c1->v (60 s); c3->v (88 s),"c1->v (entrada reinicio despues, 54 s); c3->v (receptor reinicio despues, 86 s)",True

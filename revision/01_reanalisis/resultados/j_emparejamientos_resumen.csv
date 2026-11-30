@@ -1,0 +1,7 @@
+config,pairs,unmatched,discovery_failures,df_per_1000
+cen,1289,63,39,30.25601241272304
+d_parallel,960,12,12,12.5
+d_series,621,5,0,0.0
+d_triangle,1390,3,0,0.0
+d_units,1013,0,0,0.0
+r2oo3,1444,79,63,43.62880886426593

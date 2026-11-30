@@ -1,0 +1,7 @@
+config,n,spawn_to_signal_med,spawn_to_signal_mean,signal_to_marcha_med,loss_to_paro_med
+cen,148,0.587,0.945,0.021,0.52
+d_parallel,203,0.861,1.301,0.012,0.515
+d_series,286,0.812,1.213,0.017,0.517
+d_triangle,238,0.813,1.185,0.02,0.521
+d_units,126,0.825,1.155,0.014,0.514
+r2oo3,197,0.777,1.153,0.018,0.517

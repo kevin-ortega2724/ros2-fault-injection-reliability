@@ -1,0 +1,37 @@
+{
+ "date": "2026-10-31",
+ "from": "2014-01-01",
+ "counts": {
+  "Q1": {
+   "query": "\"fault injection\" AND (\"ROS 2\" OR ROS2 OR \"Robot Operating System\")",
+   "total": 191,
+   "retrieved": 191
+  },
+  "Q2": {
+   "query": "(\"ROS 2\" OR ROS2 OR \"Robot Operating System\") AND (dependability OR resilience OR \"fault tolerance\" OR reliability) AND (crash OR \"node failure\" OR \"process failure\")",
+   "total": 1024,
+   "retrieved": 200
+  },
+  "Q3": {
+   "query": "(\"Markov\" OR CTMC OR \"reliability model\") AND \"fault injection\" AND (validation OR validated) AND (redundancy OR architecture)",
+   "total": 1014,
+   "retrieved": 200
+  },
+  "Q4": {
+   "query": "(\"work cell\" OR \"manufacturing cell\" OR \"robotic cell\") AND (reliability OR availability) AND (\"fault injection\" OR \"failure injection\")",
+   "total": 47,
+   "retrieved": 47
+  },
+  "Q5": {
+   "query": "(\"ROS 2\" OR ROS2) AND (availability OR MTBF OR MTTF OR \"first passage\") AND (model OR Markov)",
+   "total": 6176,
+   "retrieved": 200
+  },
+  "Q6": {
+   "query": "(\"common cause\" OR \"correlated failures\") AND \"fault injection\" AND redundancy",
+   "total": 205,
+   "retrieved": 200
+  }
+ },
+ "unique": 972
+}

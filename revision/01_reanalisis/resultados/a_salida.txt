@@ -1,0 +1,33 @@
+       config    n  pred_A  sd_A_exact  obs_mean  logical_mean  injector_sim_mean  gap_total  gap_schedule  gap_ros  n_signal_after_2s  n_spurious  z_logical_vs_injector  p_logical_two_sided
+0    d_series  160  20.000      20.000    22.650        22.677             19.984      2.650         2.677   -0.026                  0           0                  1.697                0.090
+1  d_parallel  160  28.193      27.960    26.699        26.722             28.009     -1.494        -1.470   -0.024                  0           0                 -0.585                0.558
+2  d_triangle  160  25.763      25.288    24.926        24.655             25.351     -0.837        -1.108    0.352                  3           1                 -0.353                0.724
+3     d_units  160  58.985      58.869    63.067        62.889             59.397      4.082         3.904    0.178                  1           0                  0.741                0.459
+4       r2oo3  160  44.070      43.099    53.987        50.747             43.587      9.917         6.677    3.240                 11           0                  2.089                0.037
+5         cen  160  47.193      46.321    47.519        45.435             46.930      0.326        -1.758    2.718                 10           4                 -0.403                0.687
+       config  P_outside_CI_if_A_true  P_C1_fails_if_A_true
+0    d_series                  0.0498                0.0435
+1  d_parallel                  0.0528                0.0458
+2  d_triangle                  0.0595                0.0508
+3     d_units                  0.0602                0.0542
+4       r2oo3                  0.0570                0.0498
+5         cen                  0.0585                0.0500
+6    ANY_of_6                  0.2898                0.2570
+r2oo3 piloto+E1a: n=220 media=52.27 IC=45.17-59.63 A=44.07 err=-15.7%
+        config model       D       p  p_holm
+0     d_series     A  0.0884  0.1543     1.0
+1     d_series     B  0.0884  0.1543     1.0
+2   d_parallel     A  0.0452  0.8841     1.0
+3   d_parallel     B  0.2208  0.0000     0.0
+4   d_triangle     A  0.0902  0.1389     1.0
+5   d_triangle     B  0.2363  0.0000     0.0
+6      d_units     A  0.0829  0.2096     1.0
+7      d_units     B  0.0829  0.2096     1.0
+8        r2oo3     A  0.0781  0.2684     1.0
+9        r2oo3     B  0.0781  0.2684     1.0
+10         cen     A  0.0365  0.9783     1.0
+11         cen     B  0.0365  0.9783     1.0
+        subset   n    mean      lo      hi       A  err_A_pct    C1  kills_mean  perm_p_diff  mannwhitney_p  ks2_p
+0     first_24  24  64.073  38.322  94.141  47.193    -26.344  True       4.375        0.227          0.551  0.693
+1  repeated_36  36  46.202  33.274  60.041  47.193      2.145  True       3.833        0.227          0.551  0.693
+2       all_60  60  53.350  40.245  67.969  47.193    -11.541  True       4.050        0.227          0.551  0.693

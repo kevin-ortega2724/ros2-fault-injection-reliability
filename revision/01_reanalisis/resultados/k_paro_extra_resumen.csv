@@ -1,0 +1,7 @@
+config,time_s,extra_s,episodes,episodes_after_final_restart,median_episode_s,extra_pct
+cen,7722.641,2.783,2.0,1.0,1.391,0.036
+d_parallel,7725.208,0.0,0.0,0.0,0.0,0.0
+d_series,7380.157,9.433,4.0,4.0,1.752,0.128
+d_triangle,7380.222,1.01,1.0,1.0,1.01,0.014
+d_units,7380.163,0.0,0.0,0.0,0.0,0.0
+r2oo3,10511.221,1.577,1.0,1.0,1.577,0.015
